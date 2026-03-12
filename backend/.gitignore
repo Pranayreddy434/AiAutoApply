@@ -1,0 +1,7 @@
+.applicaton.yml
+.env
+.application.yml
+application.yml
+*.txt
+sessions/
+*.log
